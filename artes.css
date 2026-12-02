@@ -1,0 +1,9 @@
+
+.foto-galeria {
+    border: 5px solid #c5a46d;
+    border-radius: 20px;
+    padding: 8px;
+    background-color: #f5ead5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+}
